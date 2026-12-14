@@ -17,14 +17,22 @@ the grant → check → revoke → check and grant-for-75s → auto-expiry
 flows were verified end-to-end against the Sepolia demo deployment
 through a real MCP client.
 
-## Demo (60 seconds)
+## Demo video (6 minutes)
 
-[![Watch the 60-second demo video](docs/tctc-mcp-demo-thumb.png)](https://www.youtube.com/watch?v=o547bwYT32A)
+[![Watch the 6-minute demo video: Grant once. Revoke everywhere.](docs/tctc-ica2026-video-thumb.png)](https://www.youtube.com/watch?v=TfY5YMLWOZA)
 
-*A human grants an AI agent a minting permission; the agent verifies it
-on-chain and mints an NFT. The human burns the role token — and the
-agent instantly loses the capability. Live on Sepolia, no permission
-server involved.*
+*The demo part of the IEEE ICA 2026 talk “Grant Once, Revoke
+Everywhere”. Mika grants her AI coding agent one token, and four
+applications — two MCP servers, a web API and a smart contract — accept
+it. Her employer adds a 30-minute pass that expires with no transaction.
+When the agent drifts off task, one burn closes every door at once. The
+dashboard scenes are recorded live on Sepolia, with waits for blocks sped
+up.*
+
+The earlier [60-second demo](https://www.youtube.com/watch?v=o547bwYT32A)
+shows the same kill switch from inside an MCP client: the agent verifies
+its role on-chain and mints an NFT, and refuses the next mint once the
+role token is burned.
 
 ## Quick start
 
@@ -213,7 +221,11 @@ control-token collections straight from a browser wallet. Two clients of
 one source of truth: the chain. See
 [dashboard/README.md](dashboard/README.md) for details and try-it links.
 
-[![TCTC Dashboard — inspecting a target's roles, with live hasRole verdicts and issuer grant/revoke controls](docs/tctc-mcp-dashboard.png)](https://tctc-mcp.vercel.app/)
+[![TCTC Dashboard — Mika and her agent Kit; each card is a control token that names its issuer, what it opens and how long it lasts](docs/tctc-dashboard-agents.png)](https://tctc-mcp.vercel.app/?story=ica2026&scene=3)
+
+*The first screen, in story mode (`?story=ica2026`, sample data): Mika's
+own Employee ID at the top, and her agent Kit below, holding two tokens
+from two issuers that share no administrator.*
 
 *Not just for AI-agent delegation: any ERC-7303 contract works, so the
 dashboard doubles as a general-purpose on-chain permission manager —

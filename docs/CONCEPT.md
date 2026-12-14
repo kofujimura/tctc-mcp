@@ -174,7 +174,11 @@ Priority order agreed in the discussion. **Steps 1–3 shipped in July
    a [60-second video](https://www.youtube.com/watch?v=o547bwYT32A) of
    a real agent session: the principal grants a role, the agent
    verifies it on-chain and mints; the principal burns the token and
-   the agent refuses the next mint — the kill switch, live.
+   the agent refuses the next mint — the kill switch, live. A
+   [6-minute video](https://www.youtube.com/watch?v=TfY5YMLWOZA) for
+   IEEE ICA 2026 shows it on the dashboard: one token accepted by four
+   applications, an expiry with no transaction, and one burn that closes
+   them all.
 3. **Agent skill** — ✅ shipped as
    [kofujimura/tctc-skills](https://github.com/kofujimura/tctc-skills)
    (`npx skills add kofujimura/tctc-skills`): the delegation rules for
